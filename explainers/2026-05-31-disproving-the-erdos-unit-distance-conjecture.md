@@ -37,4 +37,6 @@ AI just solved a problem that brilliant humans missed for 80 years. Which proble
 
 #AI
 
-[Original LinkedIn post and 36-page carousel](https://www.linkedin.com/posts/kevinbuehler_disproving-the-erd%C5%91s-unit-distance-conjecture-activity-7466906037997166592-fhgu) · May 31, 2026. The deck is attached to the LinkedIn post; sign in there to download it.
+[Original LinkedIn post and 36-page carousel](https://www.linkedin.com/posts/kevinbuehler_disproving-the-erd%C5%91s-unit-distance-conjecture-activity-7466906037997166592-fhgu) · May 31, 2026.
+
+[Download the 36-page explainer PDF: Beating Erdős after 80 years](../assets/2026-05-31-beating-erdos-after-80-years.pdf)
