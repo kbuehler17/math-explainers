@@ -1,3 +1,5 @@
+# Beating Erdős after 80 years: the unit distance problem
+
 An update on the disproof of the Erdős unit-distance conjecture, in 36 understandable pages:
 
 In 1946, Paul Erdős asked a question a child could state: Place n points in the plane.  How many pairs can be exactly distance 1 apart? 
